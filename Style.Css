@@ -1,0 +1,666 @@
+/* ============ GENERAL ============ */
+body {
+    margin: 0;
+    font-family: "Vueling Sans", Arial, Helvetica, sans-serif;
+    color: #111111;
+    background-color: #ffffff;
+}
+
+a {
+    text-decoration: none;
+    color: #111111;
+}
+
+h1, h2, h3, h4, .menu, .pestanas, button, .boton-blanco, .boton-borde, .boton-amarillo {
+    font-family: "Vueling Sans", Arial, Helvetica, sans-serif;
+}
+
+h2 {
+    margin: 0;
+    font-size: 36px;
+    font-weight: normal;
+}
+
+/* Caja centrada de 1296px */
+.contenedor {
+    width: 1296px;
+    margin: 0 auto;
+}
+
+/* Contiene las columnas con float */
+.fila {
+    overflow: hidden;
+}
+
+/* ============ BOTONES ============ */
+.boton-borde {
+    display: inline-block;
+    padding: 0 16px;
+    line-height: 30px;
+    border: 1px solid #111111;
+    border-radius: 16px;
+    font-size: 13px;
+}
+
+.boton-amarillo {
+    display: inline-block;
+    padding: 0 24px;
+    line-height: 44px;
+    background-color: #ffe600;
+    border-radius: 22px;
+    font-size: 14px;
+    font-weight: bold;
+}
+
+.boton-blanco {
+    display: inline-block;
+    padding: 0 38px;
+    line-height: 44px;
+    background-color: #ffffff;
+    border-radius: 22px;
+    font-size: 14px;
+    font-weight: bold;
+}
+
+/* ============ HERO ============ */
+.hero {
+    height: 775px;
+    background-color: #ffffff;
+    color: #111111;
+}
+
+.menu {
+    padding-top: 25px;
+    overflow: hidden;
+}
+
+.menu a {
+    color: #111111;
+    font-size: 14px;
+    font-weight: bold;
+    line-height: 56px;
+    white-space: nowrap;
+}
+
+.menu-izq {
+    float: left;
+    width: 610px;
+}
+
+.menu-izq a {
+    margin-right: 12px;
+}
+
+.logo {
+    float: left;
+    width: 140px;
+    text-align: center;
+    font-size: 44px;
+    font-weight: bold;
+    line-height: 56px;
+    letter-spacing: -2px;
+}
+
+.logo span {
+    font-size: 14px;
+    color: #ffe600;
+    vertical-align: top;
+    letter-spacing: 0;
+}
+
+.menu-der {
+    float: right;
+    width: 546px;
+    text-align: right;
+}
+
+.menu-der a {
+    margin-left: 14px;
+}
+
+.menu-der .accede {
+    display: inline-block;
+    padding: 0 30px;
+    line-height: 32px;
+    background-color: #ffe600;
+    color: #111111;
+    border-radius: 16px;
+    margin-left: 16px;
+}
+
+/* Pestañas */
+.pestanas {
+    margin-top: 105px;
+    text-align: center;
+}
+
+.pestanas a {
+    display: inline-block;
+    padding: 0 22px;
+    margin: 0 6px;
+    line-height: 32px;
+    background-color: #ffffff;
+    color: #111111;
+    border-radius: 16px;
+    font-size: 13px;
+    font-weight: bold;
+}
+
+.pestanas a.activa {
+    background-color: #000000;
+    color: #ffffff;
+}
+
+/* Buscador (1180 + 20 de padding = 1200) */
+.buscador {
+    width: 1180px;
+    margin: 32px auto 0 auto;
+    padding: 10px;
+    background-color: #ffffff;
+    color: #111111;
+    border-radius: 36px;
+    overflow: hidden;
+}
+
+.campo {
+    float: left;
+    height: 52px;
+    padding-left: 15px;
+    border-left: 1px solid #dddddd;
+}
+
+.campo.primero {
+    width: 236px;
+    padding-left: 24px;
+    border-left: none;
+}
+
+.campo.ancho { width: 234px; }
+.campo.fecha { width: 139px; }
+.campo.fecha2 { width: 134px; }
+.campo.pasajeros { width: 199px; }
+
+.campo label {
+    display: block;
+    margin-top: 6px;
+    font-size: 12px;
+    color: #444444;
+}
+
+.campo input {
+    width: 95%;
+    margin-top: 6px;
+    padding: 0;
+    border: none;
+    font-size: 15px;
+}
+
+.campo .valor {
+    margin: 6px 0 0 0;
+    font-size: 15px;
+}
+
+.campo .valor strong {
+    font-size: 21px;
+    font-weight: normal;
+}
+
+.buscador button {
+    float: left;
+    width: 130px;
+    height: 44px;
+    margin: 4px 10px 0 10px;
+    padding: 0;
+    background-color: #ffe600;
+    border: none;
+    border-radius: 22px;
+    font-size: 15px;
+    font-weight: bold;
+}
+
+/* Texto principal */
+.hero-texto {
+    margin: 98px 0 0 104px;
+}
+
+.etiqueta {
+    display: inline-block;
+    margin: 0;
+    padding: 2px 8px;
+    background-color: #ffffff;
+    color: #111111;
+    font-family: "Vueling Sans", Arial, Helvetica, sans-serif;
+    font-size: 22px;
+}
+
+.hero-texto h1 {
+    width: 640px;
+    margin: 0 0 28px 0;
+    font-size: 44px;
+    line-height: 54px;
+}
+
+.hero-texto h1 span {
+    background-color: #ffffff;
+    color: #111111;
+    padding: 0 8px;
+}
+
+.hero-texto .boton-blanco {
+    color: #111111;
+    border: 1px solid #111111;
+}
+
+/* ============ OFERTAS DESDE ============ */
+.ofertas {
+    padding-top: 55px;
+}
+
+.titulo-fila {
+    overflow: hidden;
+    margin-bottom: 26px;
+}
+
+.titulo-fila h2 {
+    float: left;
+    line-height: 44px;
+}
+
+.titulo-fila select {
+    float: right;
+    width: 240px;
+    height: 32px;
+    margin-top: 6px;
+    padding-left: 12px;
+    background-color: #ffffff;
+    border: 1px solid #333333;
+    border-radius: 16px;
+    font-size: 15px;
+}
+
+.oferta {
+    float: left;
+    width: 304px;
+    margin-right: 24px;
+    padding-bottom: 16px;
+    border: 1px solid #dddddd;
+    border-radius: 14px;
+    overflow: hidden;
+}
+
+.ultima {
+    margin-right: 0;
+}
+
+.oferta img {
+    display: block;
+    width: 304px;
+    height: 160px;
+}
+
+.oferta h3 {
+    margin: 16px 16px 6px 16px;
+    font-size: 22px;
+    font-weight: normal;
+}
+
+.precio {
+    margin: 0 16px 14px 16px;
+    font-size: 22px;
+}
+
+.precio span {
+    font-size: 14px;
+    font-weight: bold;
+}
+
+.oferta .boton-borde {
+    margin-left: 16px;
+}
+
+/* ============ VUELING CLUB ============ */
+.club {
+    padding-top: 90px;
+    padding-bottom: 30px;
+    overflow: hidden;
+}
+
+.club-texto {
+    float: left;
+    width: 670px;
+    padding-top: 40px;
+}
+
+.club-texto h2 {
+    width: 640px;
+    margin-bottom: 30px;
+    font-size: 40px;
+    font-weight: bold;
+    line-height: 64px;
+}
+
+.club-texto p {
+    margin: 0 0 24px 0;
+    font-size: 17px;
+    line-height: 24px;
+}
+
+.club-foto {
+    float: right;
+    position: relative;
+    width: 535px;
+    margin-right: 22px;
+}
+
+.club-foto .foto-club {
+    display: block;
+    width: 535px;
+    height: 563px;
+}
+
+.estreno {
+    position: absolute;
+    top: 374px;
+    left: 22px;
+    width: 158px;
+    height: 158px;
+    padding-top: 50px;
+    box-sizing: border-box;
+    background-color: #ffe600;
+    border-radius: 50%;
+    text-align: center;
+    font-size: 19px;
+    font-weight: bold;
+    line-height: 24px;
+}
+
+/* ============ COMPLETA TU VIAJE ============ */
+.completa {
+    padding-top: 80px;
+}
+
+.completa h2,
+.ideas h2,
+.interesar h2 {
+    margin-bottom: 26px;
+    line-height: 44px;
+}
+
+.tarjeta-gris {
+    float: left;
+    width: 416px;
+    margin-right: 24px;
+    padding-bottom: 16px;
+    background-color: #f6f6f6;
+    border-radius: 18px;
+    overflow: hidden;
+}
+
+.tarjeta-gris.ultima {
+    margin-right: 0;
+}
+
+.tarjeta-gris img {
+    display: block;
+    width: 416px;
+    height: 250px;
+}
+
+.tarjeta-gris h3 {
+    margin: 16px 16px 6px 16px;
+    font-family: "Vueling Sans", Arial, Helvetica, sans-serif;
+    font-size: 17px;
+}
+
+.tarjeta-gris p {
+    height: 40px;
+    margin: 0 16px 22px 16px;
+    font-size: 13px;
+    line-height: 20px;
+    color: #444444;
+}
+
+.tarjeta-gris .boton-borde {
+    margin-left: 16px;
+}
+
+/* ============ ¿NECESITAS IDEAS? ============ */
+.ideas {
+    padding-top: 60px;
+}
+
+.idea-grande {
+    float: left;
+    width: 636px;
+    height: 45px;
+    padding-top: 455px;
+    background-image: url("imagenes-vueling/idea-navidad.png");
+    background-size: cover;
+    background-position: center;
+    border-radius: 18px;
+    overflow: hidden;
+}
+
+.ideas-der {
+    float: right;
+    width: 636px;
+}
+
+.idea-ancha {
+    width: 636px;
+    height: 45px;
+    padding-top: 193px;
+    margin-bottom: 24px;
+    background-image: url("imagenes-vueling/idea-otono.png");
+    background-size: cover;
+    background-position: center;
+    border-radius: 18px;
+    overflow: hidden;
+}
+
+.idea-peque {
+    float: left;
+    width: 306px;
+    height: 45px;
+    padding-top: 193px;
+    border-radius: 18px;
+    background-size: cover;
+    background-position: center;
+    overflow: hidden;
+}
+
+.idea-peque.familia {
+    margin-right: 24px;
+    background-image: url("imagenes-vueling/idea-familia.png");
+}
+
+.idea-peque.finde {
+    background-image: url("imagenes-vueling/idea-finde.png");
+}
+
+.ideas p {
+    margin: 0 0 0 16px;
+}
+
+.ideas p span {
+    display: inline-block;
+    padding: 0 8px;
+    line-height: 30px;
+    background-color: #ffffff;
+    font-family: "Vueling Sans", Arial, Helvetica, sans-serif;
+    font-size: 19px;
+}
+
+/* ============ TE PUEDE INTERESAR ============ */
+.interesar {
+    padding-top: 60px;
+    padding-bottom: 70px;
+}
+
+.banner {
+    float: left;
+    width: 306px;
+    margin-right: 24px;
+    border-radius: 18px;
+    overflow: hidden;
+}
+
+.banner img {
+    display: block;
+    width: 306px;
+    height: 314px;
+}
+
+.banner.ultima {
+    margin-right: 0;
+}
+
+/* ============ ¿POR QUÉ RESERVAR? ============ */
+.porque {
+    padding: 70px 0 60px 0;
+    background-color: #f6f6f6;
+    text-align: center;
+}
+
+.porque h2 {
+    margin-bottom: 30px;
+}
+
+.motivo {
+    float: left;
+    width: 432px;
+}
+
+.motivo img {
+    display: block;
+    width: 64px;
+    height: 64px;
+    margin: 0 auto;
+}
+
+.motivo h3 {
+    margin: 12px 0 10px 0;
+    font-size: 28px;
+    font-weight: normal;
+}
+
+.motivo p {
+    margin: 0;
+    font-size: 15px;
+    color: #444444;
+}
+
+/* ============ PIE DE PÁGINA ============ */
+footer {
+    padding: 40px 0 30px 0;
+    background-color: #000000;
+    color: #ffffff;
+}
+
+footer a {
+    color: #ffffff;
+}
+
+footer h4 {
+    margin: 0 0 24px 0;
+    font-size: 19px;
+    font-weight: normal;
+}
+
+.f-logo {
+    float: left;
+    width: 144px;
+    font-size: 36px;
+    font-weight: bold;
+    letter-spacing: -2px;
+}
+
+.f-logo span {
+    font-size: 11px;
+    color: #ffe600;
+    vertical-align: top;
+    letter-spacing: 0;
+}
+
+.f-col1, .f-col2, .f-col3 {
+    float: left;
+}
+
+.f-col1 { width: 229px; }
+.f-col2 { width: 230px; }
+.f-col3 { width: 254px; }
+
+.f-col1 a, .f-col2 a, .f-col3 a {
+    display: block;
+    width: 170px;
+    margin-bottom: 16px;
+    font-size: 14px;
+    line-height: 21px;
+}
+
+.f-der {
+    float: left;
+    width: 439px;
+}
+
+.boton-borde-blanco {
+    display: block;
+    width: 150px;
+    padding: 0;
+    text-align: center;
+    line-height: 42px;
+    border: 1px solid #ffffff;
+    border-radius: 22px;
+    font-family: "Vueling Sans", Arial, Helvetica, sans-serif;
+    font-size: 14px;
+    font-weight: bold;
+}
+
+.f-redes {
+    float: left;
+    width: 200px;
+    margin-top: 40px;
+}
+
+.f-movil {
+    float: left;
+    width: 235px;
+    margin-top: 40px;
+}
+
+.red {
+    display: inline-block;
+    width: 30px;
+    margin-right: 14px;
+    line-height: 30px;
+    background-color: #ffffff;
+    color: #000000;
+    border-radius: 6px;
+    text-align: center;
+    font-weight: bold;
+}
+
+.tienda {
+    display: inline-block;
+    width: 105px;
+    margin-right: 8px;
+    line-height: 38px;
+    border: 1px solid #888888;
+    border-radius: 6px;
+    text-align: center;
+    font-size: 12px;
+}
+
+.copy {
+    margin: 30px 0 8px 0;
+    font-size: 11px;
+}
+
+.legal {
+    margin: 0;
+    font-size: 11px;
+}
+
+.legal a {
+    margin-right: 14px;
+}
